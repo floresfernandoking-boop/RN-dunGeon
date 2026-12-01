@@ -48,9 +48,9 @@ high_scores = load_high_scores()
 # --- AUDIO CONFIGURATION ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-BG_MUSIC_FILE = os.path.join(BASE_DIR, "Music", "BG_Music.ogg")
-FOOTSTEP_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Footsteps(Edited).ogg")
-CHASER_NEAR_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Chaser_Nearby(Edited).ogg")
+BG_MUSIC_FILE = os.path.join(BASE_DIR, "Music", "BG_Music.mp3")
+FOOTSTEP_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Footsteps(Edited).m4a")
+CHASER_NEAR_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Chaser_Nearby(Edited).m4a")
 CHASER_ALERT_RADIUS = 8
 
 footstep_channel = pygame.mixer.Channel(0)
