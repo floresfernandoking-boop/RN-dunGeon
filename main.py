@@ -7,6 +7,7 @@ import math
 from pathfinding.core.grid import Grid as PathGrid
 from pathfinding.finder.a_star import AStarFinder
 
+
 pygame.mixer.pre_init(44100, -16, 2, 512)
 pygame.init()
 pygame.mixer.init()
@@ -46,11 +47,16 @@ def save_high_scores(scores_dict):
 high_scores = load_high_scores()
 
 # --- AUDIO CONFIGURATION ---
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+# --- AUDIO CONFIGURATION ---
+if getattr(sys, 'frozen', False):
+    BASE_DIR = sys._MEIPASS
+else:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 BG_MUSIC_FILE = os.path.join(BASE_DIR, "Music", "BG_Music.mp3")
-FOOTSTEP_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Footsteps(Edited).m4a")
-CHASER_NEAR_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Chaser_Nearby(Edited).m4a")
+FOOTSTEP_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Footsteps(Edited).ogg")
+CHASER_NEAR_SOUND_FILE = os.path.join(BASE_DIR, "Music", "Chaser_Nearby(Edited).ogg")
+
 CHASER_ALERT_RADIUS = 8
 
 footstep_channel = pygame.mixer.Channel(0)
